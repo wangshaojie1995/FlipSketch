@@ -2,16 +2,20 @@
 <div align="center" id = "user-content-toc">
 <img align="left" width="70" height="70" src="https://github.com/user-attachments/assets/c61cec76-3c4b-42eb-8c65-f07e0166b7d8" alt="">
   
-  # [FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations](https://hmrishavbandy.github.io/flipsketch-web/)
+  # [FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations [CVPR 2025] ](https://hmrishavbandy.github.io/flipsketch-web/)
   [![arXiv](https://img.shields.io/badge/arXiv-2411.10818-b31b1b.svg)]([https://arxiv.org/abs/1234.56789](https://arxiv.org/abs/2411.10818)) [![Open in Spaces](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-md.svg)](https://huggingface.co/spaces/Hmrishav/FlipSketch)
  <br>
 [Hmrishav Bandyopadhyay](https://hmrishavbandy.github.io/) . [Yi-Zhe Song](https://personalpages.surrey.ac.uk/y.song/)
-</div>
+<!-- </div> -->
 
 
-https://github.com/user-attachments/assets/de8f2cef-3123-4a98-90e0-af59631a00f4
 
-<div align="center"> 
+<!-- https://github.com/user-attachments/assets/de8f2cef-3123-4a98-90e0-af59631a00f4 -->
+
+<!-- <div align="center"> -->
+
+  ![poster_cvpr 001](https://github.com/user-attachments/assets/96772f55-a0c8-441b-8c5e-aaf22e54abd4)
+
 
 ## ✨ Sketch + Text &#8594; Animation ✨
 
@@ -80,12 +84,9 @@ To use the codebase with PyTorch2.0, modify [here](https://github.com/hmrishavba
 If you find **FlipSketch** useful, consider citing our work: 
 
 ```bibtex
-@misc{bandyopadhyay2024flipsketch,
+@inproceedings{bandyopadhyay2024flipsketch,
   title={FlipSketch: Flipping static Drawings to Text-Guided Sketch Animations}, 
   author={Hmrishav Bandyopadhyay and Yi-Zhe Song},
-  year={2024},
-  eprint={2411.10818},
-  archivePrefix={arXiv},
-  primaryClass={cs.GR},
-  url={https://arxiv.org/abs/2411.10818}, 
+  booktitle={CVPR},
+  year={2025}
 }
